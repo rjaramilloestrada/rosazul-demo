@@ -105,7 +105,7 @@
 
       <form class="build" data-form novalidate>
         <div class="build__steps">
-          <div class="build__prog" aria-hidden="true"><i data-bar></i></div>
+          <div class="build__sticky"><div class="build__prog" aria-hidden="true"><i data-bar></i></div><a class="build__sum" href="#ficha-t" data-sum>Tu pedido · <span data-count-m>0/5</span> ↓</a></div>
 
           <fieldset class="bstep" data-bstep="ocasion">
             <legend><span class="bstep__n">1</span>¿Qué celebramos?</legend>
@@ -116,6 +116,7 @@
           <fieldset class="bstep" data-bstep="producto">
             <legend><span class="bstep__n">2</span>¿Qué le enviamos?</legend>
             <div class="plist" data-prod-opts></div>
+            <button class="link-btn plist__all" type="button" data-plist-all>Cambiar de detalle</button>
             <p class="err" data-err="producto" hidden>Elige un detalle.</p>
           </fieldset>
 
@@ -183,7 +184,7 @@
   <section class="ent" id="entregas" data-sec aria-labelledby="ent-t">
     <div class="wrap ent__grid">
       <div class="ent__copy">
-        <h2 id="ent-t" class="h2"><span class="line"><span class="ln">Entregamos</span></span> <span class="line"><span class="ln"><i>Felicidad</i></span></span></h2>
+        <h2 id="ent-t" class="h2"><span class="line"><span class="ln">Hasta su</span></span> <span class="line"><span class="ln"><i>puerta</i></span></span></h2>
         <ul class="zones" data-zones aria-label="Sectores de entrega"></ul>
         <p class="ent__note" data-envio-largo></p>
         <a class="btn btn--line" href="#" data-wa="entregas">Preguntar por mi sector</a>

@@ -172,6 +172,9 @@
       setProducto(b.dataset.p, 'armador'); nudge('tarjeta');
     });
 
+    $('[data-plist-all]').addEventListener('click', () => { $('[data-prod-opts]').classList.remove('is-picked'); });
+    $('[data-sum]').addEventListener('click', e => { e.preventDefault(); scrollToEl($('[data-ficha]')); });
+
     // 3. tarjeta
     const para = $('#f-para'), de = $('#f-de'), msg = $('#f-msg'), anon = $('[data-anon]');
     para.addEventListener('input', () => { S.para = para.value.trim(); writeName('[data-c-para]', S.para); update('tarjeta'); });
@@ -229,6 +232,7 @@
   function setProducto(id, origen) {
     S.producto = id;
     $$('[data-p]').forEach(x => x.setAttribute('aria-pressed', x.dataset.p === id));
+    $('[data-prod-opts]').classList.add('is-picked');
     update('producto');
     if (origen !== 'armador') track('select_product', { producto: id, origen });
   }
@@ -344,6 +348,7 @@
     });
     const n = Object.values(d).filter(Boolean).length;
     $('[data-count]').textContent = `${n}/5`;
+    $('[data-count-m]').textContent = `${n}/5`;
     $('[data-bar]').style.transform = `scaleX(${n / 5})`;
     $('[data-preview]').textContent = buildMessage();
   }
@@ -382,7 +387,8 @@
       const ar = $('#arma').getBoundingClientRect();
       const inArma = ar.top < innerHeight * .8 && ar.bottom > innerHeight * .2;
       const nearEnd = $('.foot').getBoundingClientRect().top < innerHeight;
-      mbar.classList.toggle('on', hero.bottom < 0 && !inArma && !nearEnd);
+      const prods = $('#pedidos').getBoundingClientRect();
+      mbar.classList.toggle('on', hero.bottom < 0 && prods.top > innerHeight * .5 && !inArma && !nearEnd);
     };
     addEventListener('scroll', onScroll, { passive: true });
     onScroll();

@@ -51,9 +51,9 @@
   ],
 
   "productos_extra": [
-    { "id": "desayuno", "nombre": "Desayuno sorpresa", "precio": null },
-    { "id": "eternas", "nombre": "Flores eternas", "precio": null },
-    { "id": "boxxl", "nombre": "Box Flowers XL", "precio": null },
+    { "id": "desayuno", "nombre": "Desayuno sorpresa", "img": "assets/img/desayuno.webp", "precio": null },
+    { "id": "eternas", "nombre": "Flores eternas", "img": "assets/img/eternas.webp", "precio": null },
+    { "id": "boxxl", "nombre": "Box Flowers XL", "img": "assets/img/caja.webp", "precio": null },
     { "id": "recomienden", "nombre": "Que me recomienden", "precio": null, "libre": true }
   ],
 
