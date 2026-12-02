@@ -47,7 +47,7 @@
     { "id": "cajonera", "nombre": "Cajonera floral", "img": "assets/img/caja.webp", "precio": null },
     { "id": "lirios", "nombre": "Lirios y rosas", "img": "assets/img/lirios.webp", "precio": null },
     { "id": "rosadas", "nombre": "Rosas rosadas", "img": "assets/img/rosas-rosadas.webp", "precio": null },
-    { "id": "rojiblancas", "nombre": "Rosas rojas y blancas", "img": "assets/img/rosas-rojas.webp", "precio": null }
+    { "id": "rojiblancas", "nombre": "Rosas rojas y blancas", "img": "assets/img/rojiblancas.webp", "precio": null }
   ],
 
   "productos_extra": [

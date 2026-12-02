@@ -16,5 +16,6 @@ Todas las fotos son **referenciales** y se usan bajo la [Unsplash License](https
 | graduacion.webp | https://unsplash.com/photos/tfrI6Hg5nj0 | Zach Camp | Foto referencial: ramo de rosas amarillas y margaritas blancas para celebraciones | 900x1125 | 74 |
 | cumple.webp | https://unsplash.com/photos/GPc38wLQVfM | Nataliya Melnychuk | Foto referencial: pastel de cumpleaños decorado con flores rosadas y gypsophila | 900x1125 | 41 |
 | entrega.webp | https://unsplash.com/photos/dPHgdWPh5vg | Anita Austvika | Foto referencial: manos sosteniendo un ramo de ranúnculos naranjas para entregar | 900x600 | 20 |
+| rojiblancas.webp | https://unsplash.com/photos/2c1ZIxAEXNM | Natalie Kinnear | Foto referencial: ramo de rosas rojas, blancas y rosadas visto desde arriba sobre fondo rosa | 900x1125 | 36 |
 
-**Peso total:** 673 KB.
+**Peso total:** 819 KB (14 imágenes).
