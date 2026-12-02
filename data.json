@@ -1,0 +1,95 @@
+{
+  "negocio": "Rosazul Detalles",
+  "lema": "Entregamos Felicidad",
+  "bajada": "Florería y desayunos sorpresa en Guayaquil",
+  "instagram": "rosazul_detalles_ec",
+  "instagram_eventos": "rosazul_eventos_ec",
+  "whatsapp": "593986954737",
+  "whatsapp_visible": "098 695 4737",
+  "pagos": "Aceptamos tarjeta",
+
+  "demo": {
+    "banner": true,
+    "texto": "Demo preparado por IGNIS, no es el sitio oficial de Rosazul Detalles."
+  },
+
+  "temporada": {
+    "activa": true,
+    "titulo": "Pedidos de Navidad abiertos",
+    "fecha_limite": null,
+    "fecha_limite_nota": "Fecha límite: PENDIENTE"
+  },
+
+  "envio": {
+    "sectores": ["Guayaquil", "Samborondón", "Durán"],
+    "nota": "El envío es adicional y depende del sector. Su valor se confirma por WhatsApp.",
+    "nota_corta": "El valor del envío se confirma según el sector."
+  },
+
+  "hero": {
+    "imagen": "assets/img/hero.webp",
+    "alt": "Foto referencial: ramo de flores en tonos rosa"
+  },
+
+  "ocasiones": [
+    { "id": "navidad", "nombre": "Navidad", "img": "assets/img/navidad.webp", "linea": "Detalles para la mesa, la oficina y la familia." },
+    { "id": "cumple", "nombre": "Cumpleaños", "img": "assets/img/cumple.webp", "linea": "Flores, dulces y una tarjeta con su nombre." },
+    { "id": "amor", "nombre": "Amor", "img": "assets/img/rosas-rojas.webp", "linea": "Rosas para decirlo sin rodeos." },
+    { "id": "desayuno", "nombre": "Desayunos sorpresa", "img": "assets/img/desayuno.webp", "linea": "Que el día empiece en la puerta." },
+    { "id": "eternas", "nombre": "Flores eternas", "img": "assets/img/eternas.webp", "linea": "Un detalle que se queda." },
+    { "id": "box", "nombre": "Box Flowers XL", "img": "assets/img/caja.webp", "linea": "Flores en caja, en grande." },
+    { "id": "grado", "nombre": "Graduación", "img": "assets/img/graduacion.webp", "linea": "Para el día que se gradúa." }
+  ],
+
+  "productos": [
+    { "id": "girasoles", "nombre": "Bouquet pequeño de girasoles", "img": "assets/img/girasoles.webp", "precio": "11,99", "precio_nota": "precio de promoción", "destacado": true },
+    { "id": "jardin", "nombre": "Bouquet Jardín floral", "img": "assets/img/hero.webp", "precio": null },
+    { "id": "cajonera", "nombre": "Cajonera floral", "img": "assets/img/caja.webp", "precio": null },
+    { "id": "lirios", "nombre": "Lirios y rosas", "img": "assets/img/lirios.webp", "precio": null },
+    { "id": "rosadas", "nombre": "Rosas rosadas", "img": "assets/img/rosas-rosadas.webp", "precio": null },
+    { "id": "rojiblancas", "nombre": "Rosas rojas y blancas", "img": "assets/img/rosas-rojas.webp", "precio": null }
+  ],
+
+  "productos_extra": [
+    { "id": "desayuno", "nombre": "Desayuno sorpresa", "precio": null },
+    { "id": "eternas", "nombre": "Flores eternas", "precio": null },
+    { "id": "boxxl", "nombre": "Box Flowers XL", "precio": null },
+    { "id": "recomienden", "nombre": "Que me recomienden", "precio": null, "libre": true }
+  ],
+
+  "sin_precio": "Consulta precio",
+
+  "frases": {
+    "navidad": ["Feliz Navidad. Gracias por estar en mi año.", "Que esta Navidad te llegue con flores y abrazos."],
+    "cumple": ["Feliz cumpleaños. Hoy todo es para ti.", "Otro año contigo es mi mejor regalo."],
+    "amor": ["Te elegiría otra vez, todos los días.", "Para la persona que me cambia el día."],
+    "desayuno": ["Buenos días. Hoy empieza bonito.", "Para que tu día arranque con una sonrisa."],
+    "eternas": ["Como estas flores, lo nuestro se queda.", "Un detalle para que me recuerdes siempre."],
+    "box": ["Porque te lo mereces en grande.", "Una caja llena de cariño para ti."],
+    "grado": ["Lo lograste. Qué orgullo verte llegar.", "Felicidades. Lo mejor recién empieza."],
+    "general": ["Pensé en ti y quise que lo supieras.", "Un detalle pequeño para alguien enorme."]
+  },
+
+  "franjas": [
+    { "id": "manana", "nombre": "En la mañana" },
+    { "id": "tarde", "nombre": "En la tarde" },
+    { "id": "cualquiera", "nombre": "Cualquier hora" }
+  ],
+  "dias_a_mostrar": 21,
+
+  "mensaje": {
+    "saludo": "Hola Rosazul, quiero hacer un pedido desde su página:",
+    "cierre": "Quedo pendiente del valor del envío y a la confirmación. Gracias.",
+    "general": "Hola Rosazul, vi su página y quiero hacer un pedido."
+  },
+
+  "medicion": {
+    "meta_pixel_id": "",
+    "ga4_id": ""
+  },
+
+  "notas": {
+    "fotos": "Fotos referenciales de Unsplash, no son de Rosazul. Se reemplazan por sus fotos reales.",
+    "precios": "El único precio visible es el de la promoción publicada en su Instagram. Lo demás se consulta por WhatsApp."
+  }
+}
