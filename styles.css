@@ -251,7 +251,7 @@ i, em { font-style: italic; }
 
 /* ---------- pie ---------- */
 .foot { background: var(--tinta); color: var(--papel); padding: 36px 0 110px; overflow: hidden; }
-.foot .foot__word { display: block; margin: 0 0 18px; font: 400 clamp(96px, 30vw, 300px)/1 var(--script); color: var(--rosa); white-space: nowrap; }
+.foot .foot__word { display: block; margin: 0 0 18px; font: 400 clamp(96px, 30vw, 300px)/1.3 var(--script); color: var(--rosa); white-space: nowrap; }
 .foot__cols { display: grid; gap: 26px; }
 .foot h3 { margin: 0 0 10px; font: 600 12px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--rosa); }
 .foot a, .foot p { display: block; margin: 0 0 8px; font-size: 15px; color: rgba(246,239,228,.86); text-decoration: none; }
@@ -274,7 +274,7 @@ i, em { font-style: italic; }
   .topnav a { font: 500 15px/1 var(--sans); text-decoration: none; padding: 6px 0; border-bottom: 1.5px solid transparent; transition: border-color .2s; }
   .topnav a:hover, .topnav a.is-on { border-color: var(--rosa-tx); }
   .hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; padding: 48px var(--gut) 90px; min-height: calc(100svh - 120px); }
-  .hero__t { font-size: clamp(84px, 10.5vw, 156px); }
+  .hero__t { font-size: clamp(76px, 8.2vw, 128px); }
   .hero__bloom { width: 100%; max-width: 560px; }
   .occ { padding: 0; }
   .occ__pin { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 60px 0; }
